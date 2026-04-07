@@ -1,0 +1,2 @@
+*{font-family:Courier New,Courier,monospace}body{padding:60px}input{color:gray;font-size:1.2rem;width:100%}.card-grid{flex-direction:row;flex-wrap:wrap}.card,.card-grid{display:flex;justify-content:center}.card{align-items:center;background-color:#fff;border:1px solid grey;border-radius:6px;flex-direction:column;margin-bottom:10px;margin-right:10px;overflow:hidden;width:200px}.card p{padding:5px;text-align:center}.card img{max-height:170px;object-fit:cover;width:100%}
+/*# sourceMappingURL=main.59a0d8c3.css.map*/
